@@ -530,3 +530,12 @@ tags: [zaphiel, open-loops]
 - Father's email, for the second founder account (Zaphiel runs app.platform_invite_founder).
 - Then the TD invitation (steps in 20_Technical_Director_Access.md).
 - APEX: Ryan to resend the truncated "APEX FULL MARKETING SYSTEM COMPLETION" brief.
+
+## 2026-11-28 (evening) — still open (founder protection)
+- DONE: both GitHub repositories created (Ryan); public pages published; TD workspace filled.
+- Ryan:
+  - make `ryan`, `master-selina` and `Bio-Nov-website` private, then tell Zaphiel so it checks the pages straight away;
+  - paste the Vercel Ignored Build Step command;
+  - add the three n8n credentials;
+  - give his father's email.
+- TD invitation stays on hold until Ryan says so.
