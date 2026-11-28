@@ -519,3 +519,14 @@ tags: [zaphiel, open-loops]
 - Turn on 2-step verification on GitHub, Google, Vercel, Supabase, n8n, Meta and the domain registrar. Keep the recovery email and phone on founder accounts.
 - Confirm Supabase daily backups. Weekly off-GitHub copy of repos and n8n exports (to Ryan's Google Drive): to build.
 - Optional, not bought: GitHub Team (protected branches on private repos).
+
+## 2026-11-28 — Founder protection, Ryan's remaining one-time steps
+- GitHub: create empty `ryandhana1515-stack.github.io` (Public) and `fusiontech-dev` (Private). Zaphiel then publishes the two public pages, verifies them and gives the go to make `ryan` and `master-selina` private. `Bio-Nov-website` can be made private now.
+- Vercel: paste the Ignored Build Step command (release gate; also stops previews running with production secrets). Not active yet: previews still built on 2026-11-28 18:34 UTC.
+- n8n credentials, then Zaphiel publishes "Founder Backups":
+  - "Google Drive (founder backups)" (Sign in with Google);
+  - "n8n API (founder)";
+  - "FusionTech Backup key" (Header Auth `X-Backup-Key`; the value comes from Master Control → Security → Create backup key).
+- Father's email, for the second founder account (Zaphiel runs app.platform_invite_founder).
+- Then the TD invitation (steps in 20_Technical_Director_Access.md).
+- APEX: Ryan to resend the truncated "APEX FULL MARKETING SYSTEM COMPLETION" brief.
