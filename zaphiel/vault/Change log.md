@@ -1251,3 +1251,21 @@ tags: [zaphiel, changelog]
   - Meta spend, impressions and clicks replace Omneky's copy, so nothing is counted twice.
   - English display names are cached in migration 058.
   - `marketing/ask` now runs the APEX agent.
+
+## 2026-11-28 — Founder protection and Technical Director access (fusion-edg-core#112, migration 059)
+- Roles in Master Control: **founder** (Ryan; his father next), **technical_director**, **staff** with configurable permissions.
+- The rules live in the production DATABASE (triggers and functions), not in app code a developer can edit. The app cannot:
+  - create a founder, promote anyone to founder, or disable, downgrade, rename or reset a founder;
+  - delete or alter audit records;
+  - decide an approval itself.
+- Founder Approval Engine (`app.founder_approvals`):
+  - each request shows who, what, why, departments, security/financial risk, the exact operation (hashed), backup status and rollback;
+  - requests expire (48 h; 4 h when critical);
+  - any change to the operation voids the approval;
+  - critical requests need both founders (or a sign-in from the last 10 minutes while only one founder exists).
+- `GET /release-check?sha=` is the production release gate: 200 only for a founder-approved commit (verified live: unapproved returns 403).
+- Master Control → **Security**: team, roles, pending approvals, approved releases, emergency "Revoke access now" (ends sessions, cancels requests, stops keys, lists the manual steps per provider), founder invite, platform guidance and security activity.
+- Tested with a separate Technical Director account (7 tests; 430 pass in total):
+  - escalation, founder removal and forged approvals are refused;
+  - unapproved release is refused;
+  - revocation works.

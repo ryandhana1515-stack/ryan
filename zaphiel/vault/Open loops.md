@@ -510,3 +510,12 @@ tags: [zaphiel, open-loops]
 - Ryan: add SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in Vercel. Large uploads need them, and video analysis is built on top.
 - Not built yet: video analysis (frames + transcript); formal Meta A/B split test (ad studies); live Controlled Autopilot executor (stays off until Ryan authorizes).
 - First real paused campaign: Ryan asks APEX in the Assistant, approves the plan code, then the create code.
+
+## 2026-11-28 — Founder protection (Ryan's one-time actions)
+- URGENT: make GitHub repo `ryan` (Company Brain) private; also decide on `Bio-Nov-website` and `master-selina` (both public).
+- Vercel → fusion-edg-core-api → Settings → Git → Ignored Build Step: turn the release gate on (calls /release-check). Until then, a merge to main still deploys.
+- Invite the TD: GitHub collaborator (Write) on fusion-edg-core only; n8n Member; Meta business "employee" with partial access; Master Control via Security → team invite (role Technical Director). No Vercel or Supabase seat.
+- Father as second founder: Zaphiel runs `app.platform_invite_founder` on the database when Ryan gives the email.
+- Turn on 2-step verification on GitHub, Google, Vercel, Supabase, n8n, Meta and the domain registrar. Keep the recovery email and phone on founder accounts.
+- Confirm Supabase daily backups. Weekly off-GitHub copy of repos and n8n exports (to Ryan's Google Drive): to build.
+- Optional, not bought: GitHub Team (protected branches on private repos).

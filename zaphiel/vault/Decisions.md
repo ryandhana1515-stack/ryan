@@ -688,3 +688,14 @@ Newest first. Agents and Claude sessions obey these; contradict one only after f
 - Meta is the primary source for Facebook and Instagram numbers. Omneky supplements analytics and runs creatives and operations. The same spend is never added twice.
 - Names are shown in English; Meta IDs and original names are kept.
 - Unmeasured metrics say "unavailable" with the reason.
+
+## 2026-11-28 — Full Technical Access with Founder Approval (Ryan)
+- The Technical Director builds, repairs and tests everything without approval in development (his own GitHub account, local/dev database, n8n Member).
+- Founder approval is required for:
+  - production deploys and production database migrations;
+  - destructive operations and deleting production workflows;
+  - replacing production credentials and connecting new paid services;
+  - exporting sensitive data and granting external access;
+  - live ad spend and customer data.
+- Ownership, billing and recovery of every service stay on founder accounts. The TD never gets production database credentials or infrastructure ownership.
+- Founder protections are enforced in the database. Only founders apply production migrations.
