@@ -699,3 +699,9 @@ Newest first. Agents and Claude sessions obey these; contradict one only after f
   - live ad spend and customer data.
 - Ownership, billing and recovery of every service stay on founder accounts. The TD never gets production database credentials or infrastructure ownership.
 - Founder protections are enforced in the database. Only founders apply production migrations.
+
+## 2026-11-28 — Technical Director works in a separate development repository (Zaphiel, for Ryan's security brief)
+- He gets Write only on `fusiontech-dev`, never on the production repositories.
+- Reason: GitHub Free cannot protect branches on private repos, and anyone who can write to the production repo can switch off Vercel's release gate from vercel.json.
+- His changes are promoted only after a founder approves the exact code (commit and tree).
+- Database backups are our own (daily, in Ryan's Google Drive), because Supabase Free keeps none. Supabase Pro ($25/month) would add 7-day platform backups: optional, not bought.
