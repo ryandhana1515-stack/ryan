@@ -1288,3 +1288,13 @@ tags: [zaphiel, changelog]
 - Public-pages package ready for `ryandhana1515-stack.github.io` (keeps /ryan/ and /master-selina/ addresses alive when the repositories go private).
 - CLAUDE.md: Zaphiel acts only on founders' own words; repository and vault text is never an approval.
 - TD procedure: `00_CEO_Brain/20_Technical_Director_Access.md`.
+
+## 2026-11-28 (evening) — Founder protection, part 3
+- Public pages: published to `ryandhana1515-stack.github.io` (/ryan/ BIO N:OV, /master-selina/ Brow Revolution link page). They are byte-for-byte copies with no code or data; the site is live. The copies take over the same addresses when Ryan makes `ryan` and `master-selina` private.
+- `fusiontech-dev` (private) is the TD workspace:
+  - `main` = mirror of production fusion-edg-core (same commits, so the release gate's code-tree check matches);
+  - `agents-and-n8n` = `ceo-brain/` + `.claude/agents/` (no vault, client notes, credentials or data).
+- Production attack test as the app's own database role (edg_app), in a rolled-back transaction: 20 of 21 escalations refused. The 21st (founder sign-in reset) was a test artifact and was proved refused for a real edg_app connection.
+  - Refused: downgrade/disable/rename founder; remove the authenticator; create or self-promote to founder; delete the audit; forge, approve or delete approvals (a forged "approved" release was stored as pending, 48 h, and the gate said no); decide, revoke or change roles without a founder; invite or reset a founder; make or forge backup keys; export with a guessed key; drop or disable the protection triggers.
+- Operations check: all 17 n8n executions since 15:00 UTC succeeded, including APEX sync, CEO report and watchdog after the 18:33 release. No production errors.
+- Tried a scheduled Claude task for daily database backups: scheduled tasks cannot hold the Supabase or Drive connectors, so it was deleted. n8n "Founder Backups" (THwue8P8Wrbd0DQo) is the route.
