@@ -539,3 +539,7 @@ tags: [zaphiel, open-loops]
   - add the three n8n credentials;
   - give his father's email.
 - TD invitation stays on hold until Ryan says so.
+
+## 2026-11-29 — Project AION
+- Ryan: create the "FusionTech AI" business in Master Control (Clients → New business), then "Sign in as me". Zaphiel then loads the Master Company Brain into it, and Ryan types: "AION, write a one-page business summary of FusionTech AI as a PDF".
+- Next build: Priority 2 (two founders, Personal Brains, shared project), then Priority 3 (uploads, PPTX/XLSX).

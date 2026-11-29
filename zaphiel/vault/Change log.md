@@ -1298,3 +1298,11 @@ tags: [zaphiel, changelog]
   - Refused: downgrade/disable/rename founder; remove the authenticator; create or self-promote to founder; delete the audit; forge, approve or delete approvals (a forged "approved" release was stored as pending, 48 h, and the gate said no); decide, revoke or change roles without a founder; invite or reset a founder; make or forge backup keys; export with a guessed key; drop or disable the protection triggers.
 - Operations check: all 17 n8n executions since 15:00 UTC succeeded, including APEX sync, CEO report and watchdog after the 18:33 release. No production errors.
 - Tried a scheduled Claude task for daily database backups: scheduled tasks cannot hold the Supabase or Drive connectors, so it was deleted. n8n "Founder Backups" (THwue8P8Wrbd0DQo) is the route.
+
+## 2026-11-29 — Project AION, Priority 1 (fusion-edg-core#114, migration 062)
+- AION (formerly NOVA) now orchestrates: one instruction in the CEO chat → AION picks the capability → child job → result.
+- SCRIBE `doc.pdf.create`:
+  - reads approved Company Brain knowledge, filtered by the asker's permissions in the database;
+  - writes with [S1] citations, makes a real PDF, reopens and checks it, and stores it with its checksum and sources;
+  - the chat shows the file with Open / Download.
+- Verified in the real UI (local Playwright run with the Master Company Brain as knowledge); deployed; 436 tests pass.

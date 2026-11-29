@@ -261,3 +261,14 @@ Colours (Ryan, 26 Nov): GREEN = works and verified end to end · YELLOW = built,
 7. **Accounting, calendar and payroll.** Ryan creates the FusionTech Xero, Google and Meta developer apps and test accounts, and picks Stripe and payroll providers when a client needs them.
 8. **Approvals.** Ryan authorises the n8n MCP connector so n8n runs can be verified. He also sends the unsent Omneky email about agency use and token lifetime.
 9. **Dad's login.** Ryan gives his dad's name, email and WhatsApp number.
+
+## Project AION (Ryan, 2026-11-29) — engineering tracker
+| Item | State | Evidence |
+|---|---|---|
+| Step 0 inventory | Done | Spine: Action Engine = registry + durable jobs + approvals + retries + dead letter + events + usage + audit (working). Worker: Supabase pg_cron → /cron/tick every minute (120/120 OK in 2 h). Missing: FusionTech AI's own workspace, knowledge engine (files/embeddings), file generation. Supabase Storage blocked (key not in Vercel), so files are stored in the database. |
+| P1 AION → SCRIBE PDF | **Working, verified locally in the real UI; live in production (fusion-edg-core#114, migration 062)** | 5 tests (end-to-end PDF, isolation, restricted sources, timer retry, questions still answered). Playwright: sign-in → AION chat → PDF card → download → 1 page, cited sources → job evidence. Production: /app/api/files 401 without a session; Claude connected. |
+| P1 in production on FusionTech's own data | Blocked on Ryan | Needs the FusionTech AI workspace (Master Control → Clients → New business), then Zaphiel loads the Master Company Brain as knowledge. |
+| NOVA → AION (visible) | Done | Keys unchanged. |
+| P2 Personal Brain + two founders | Next | |
+| P3 knowledge upload + PPTX/XLSX | Queued | |
+| P4–P9 | Queued | |
