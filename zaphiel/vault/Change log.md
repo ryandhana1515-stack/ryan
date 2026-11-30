@@ -1306,3 +1306,14 @@ tags: [zaphiel, changelog]
   - writes with [S1] citations, makes a real PDF, reopens and checks it, and stores it with its checksum and sources;
   - the chat shows the file with Open / Download.
 - Verified in the real UI (local Playwright run with the Master Company Brain as knowledge); deployed; 436 tests pass.
+
+## 2026-11-30 — Project AION mandate (batch 1)
+- Permanent requirements and queue: `00_CEO_Brain/21_Project_AION_Mandate.md`, `22_Engineering_Queue.md`; CLAUDE.md now makes every session read both first.
+- SCRIBE PowerPoint (any length) + Excel (live, safe-list formulas) through AION, verified in the real UI (local) and by python-pptx / LibreOffice. PR fusion-edg-core#115 is WAITING for Ryan's approval.
+- TITAN defect fix: calendar-dependent ai-team tests (failed on Mondays) — root cause and fix in #115.
+- APEX production evidence 2026-11-30:
+  - Meta read: S$34.25, 8 conversations;
+  - 30-day audit: S$1,328.53 / 182 conversations;
+  - diagnosis: 4 on target, 1 over;
+  - practice optimiser recommends replacing "Video 6".
+- Correction: releases #113 and #114 were approved by Zaphiel recording Ryan's standing authorisation itself. From now on releases wait for Ryan's decision in Master Control (rule added to CLAUDE.md).

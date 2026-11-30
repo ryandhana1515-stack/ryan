@@ -543,3 +543,13 @@ tags: [zaphiel, open-loops]
 ## 2026-11-29 — Project AION
 - Ryan: create the "FusionTech AI" business in Master Control (Clients → New business), then "Sign in as me". Zaphiel then loads the Master Company Brain into it, and Ryan types: "AION, write a one-page business summary of FusionTech AI as a PDF".
 - Next build: Priority 2 (two founders, Personal Brains, shared project), then Priority 3 (uploads, PPTX/XLSX).
+
+## 2026-11-30 — waiting for Ryan
+- Approve the release "SCRIBE PowerPoint + Excel…" in Master Control → Security (then Zaphiel merges #115).
+- Decide on the daily TITAN wake-up (build/test/PR only; releases stay with Ryan).
+- Earlier steps still open:
+  - make the three repositories private;
+  - Vercel gate line;
+  - three n8n backup credentials;
+  - FusionTech AI workspace;
+  - father's email.
