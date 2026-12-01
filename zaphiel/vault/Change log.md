@@ -1347,3 +1347,10 @@ tags: [zaphiel, changelog]
 - Video review now uses up to 6 frames Meta sampled through the video.
 - 438/438 tests pass. #117 is closed (included in #118); its request 3a8b5a40 was cancelled. New request 0355759e is PENDING Ryan.
 - Brow policy today: target S$10; no daily caps; no allowed actions; manual mode; no measured Omneky price per image yet.
+
+## 2026-12-01 — APEX #118 released (Ryan approved bdf469cf in Master Control)
+- Migration 064 applied and recorded. #118 merged as 5ef1af4; the merged tree equals the approved tree 7639605. Vercel deployment dpl_7YWoxq8ZNWHqjgahiGQ14DieXfkB is READY with no runtime errors.
+- n8n workflow wzHChw7JrQy9Lrcw is now: Sync → Diagnosis → Optimiser → pause 90 s → APEX cycle → pause 90 s → Creative library (published).
+- First real creative scan (run 4071): **40 Brow ads read from Meta (38 distinct creatives: 33 video ads, 5 image ads)**. The first 2 images were analysed ("New Engagement Ad", "Image 3"); the rest continue at 2 per run.
+- The APEX cycle step hit Meta's rate limit (code 17) in runs 4066 and 4071. The audit, optimiser, cycle and APEX chat all re-read the same lists. Fix is #119 (shared reads + fail-safe); request e99a6916 is PENDING Ryan. Nothing was changed on Meta.
+- Brow stays in manual mode with live autopilot OFF.
