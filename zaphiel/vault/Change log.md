@@ -1333,3 +1333,9 @@ tags: [zaphiel, changelog]
   - Omneky: health ok; Facebook connected; 2,952 credits; launch preflight passes all 4 checks; min daily budget SGD 6.49. Google/TikTok/LinkedIn not connected.
   - Metricool: auth ok; no ad account on either brand; no social profile on BROWREVOLUTION.
   - n8n: manual runs 4057 (watchdog, ok) and 4056 (sync → diagnose: Meta yesterday S$34.39, 8 conversations; 4 on target, 1 over).
+
+## 2026-12-01 — APEX #116 released (Ryan approved in Master Control)
+- Founder approval 812047eb: approved 13:07 UTC, bound to commit af6d580 / tree 2f7f42c. Merged as ed54e0b; the merged tree is identical.
+- Migration 063 applied to production and recorded in app.schema_migrations.
+- Vercel production deployment dpl_2VsqHVBdBxjD4uugx5SpBqEjjJAt is READY for ed54e0b. Release-check returns 200; no runtime errors in the last hour; new approval labels are live in /app.
+- Next: #117 (jobs/apex-lab, a daily n8n job for fatigue + funnel in practice mode). Release request 3a8b5a40 is PENDING Ryan.

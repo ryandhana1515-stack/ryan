@@ -18,7 +18,7 @@ APEX first. One line per item; evidence = file, job id, n8n execution id, provid
 | 10 | APEX diagnosis | DONE (prod) | audit.full 30 d S$1,328.53 / 182 conversations; diagnose.auto 4 on target, 1 over |
 | 11 | Real PAUSED campaign after approval | READY, WAITING for Ryan's words + code | Omneky preflight 2026-12-01 all 4 checks pass (incl. page_in_promote_pages); min daily budget SGD 6.49 (engagement) |
 | 12 | Supported ad controls | BUILT (prod: pause/resume/budget/duplicate; #116 adds replace creative) | marketing-omneky.test.ts "APEX lab"; live use needs Ryan's code |
-| 13 | Supported A/B test (Meta ad study) | BUILT, release WAITING (#116) | Meta ad_studies SPLIT_TEST, 50/50 cells, code-bound, read back (test) |
+| 13 | Supported A/B test (Meta ad study) | LIVE (prod ed54e0b, #116) | Meta ad_studies SPLIT_TEST, 50/50 cells, code-bound, read back (test) |
 | 14 | Marketing n8n executions | DONE (prod) | APEX workflows wzHChw7JrQy9Lrcw / NhthDWWJUfrv80UV / r6QQng5iDbDC1qjT / vdCBhDOgA31LOuG7 all successful since 2026-11-27 |
 | 15 | John test enquiry + follow-up | QUEUED | |
 | 16 | Website request → working preview | QUEUED (website.build needs GitHub+Vercel tokens for client sites) | |
@@ -34,7 +34,7 @@ APEX first. One line per item; evidence = file, job id, n8n execution id, provid
 
 ## Workstream queue
 - A APEX (2026-12-01): #116 = fatigue, image/video review, replace creative, Meta split test, ad→sale funnel (CTWA referral), AION→APEX;
-  release request 812047eb PENDING Ryan; migration 063 after approval. A1 campaign creator end to end with real PAUSED campaign (after Ryan's code) · A2 Meta ad study (formal A/B)
+  RELEASED 2026-12-01 (ed54e0b, migration 063 applied). #117 daily fatigue+funnel job: request 3a8b5a40 PENDING Ryan. A1 campaign creator end to end with real PAUSED campaign (after Ryan's code) · A2 Meta ad study (formal A/B)
   · A3 lead→sale attribution from John/CRM · A4 creative production via Omneky with approval · A5 Autopilot live switch
   (OFF until Ryan).
 - B TITAN/NEXUS: B1 daily Claude Code wake-up continuing this queue (REFUSED by the safety system when it could release unattended; DECISION for Ryan: a wake-up that only builds, tests and opens PRs, releases stay with him) · B2 TITAN
