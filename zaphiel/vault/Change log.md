@@ -1339,3 +1339,11 @@ tags: [zaphiel, changelog]
 - Migration 063 applied to production and recorded in app.schema_migrations.
 - Vercel production deployment dpl_2VsqHVBdBxjD4uugx5SpBqEjjJAt is READY for ed54e0b. Release-check returns 200; no runtime errors in the last hour; new approval labels are live in /app.
 - Next: #117 (jobs/apex-lab, a daily n8n job for fatigue + funnel in practice mode). Release request 3a8b5a40 is PENDING Ryan.
+
+## 2026-12-01 — APEX autonomous cycle built (fusion-edg-core#118, pending)
+- MONITOR → DIAGNOSE → DECIDE → CREATE → EXECUTE → VERIFY → LEARN → REPORT, every 3 h (`jobs/apex-autopilot`, added to n8n workflow wzHChw7JrQy9Lrcw after release).
+- Modes: manual / approval / autopilot. LIVE is switched on only by the owner in the app ("LIVE AUTOPILOT"); a DB trigger refuses the system role, n8n and admins. Until LIVE, every action is rehearsed with Meta validate-only.
+- Limits: cooldown, actions per run, % budget change, daily caps, weekly creative credits, emergency stop. Learning is from measured outcomes.
+- Video review now uses up to 6 frames Meta sampled through the video.
+- 438/438 tests pass. #117 is closed (included in #118); its request 3a8b5a40 was cancelled. New request 0355759e is PENDING Ryan.
+- Brow policy today: target S$10; no daily caps; no allowed actions; manual mode; no measured Omneky price per image yet.
