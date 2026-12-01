@@ -1317,3 +1317,19 @@ tags: [zaphiel, changelog]
   - diagnosis: 4 on target, 1 over;
   - practice optimiser recommends replacing "Video 6".
 - Correction: releases #113 and #114 were approved by Zaphiel recording Ryan's standing authorisation itself. From now on releases wait for Ryan's decision in Master Control (rule added to CLAUDE.md).
+
+## 2026-12-01 — Project APEX completion (Zaphiel as TITAN)
+- Built fusion-edg-core#116 (branch apex/completion). It adds:
+  - creative fatigue (Meta 3 vs 14 days);
+  - image/video creative review from the ad's real picture;
+  - replace creative (new ad in the same ad set, then the old ad paused, read back);
+  - formal Meta split test (ad study);
+  - ad → enquiry → booking → sale funnel (WhatsApp Click-to-WhatsApp referral now kept on the lead);
+  - AION → APEX (`command_apex` / `apex.command`);
+  - migration 063.
+- Tests: 437/437 (49 files). The Monday ai-team calendar fix from #115 was ported.
+- Release request 812047eb is PENDING Ryan's approval in Master Control → Security. Not merged, not deployed.
+- Live checks:
+  - Omneky: health ok; Facebook connected; 2,952 credits; launch preflight passes all 4 checks; min daily budget SGD 6.49. Google/TikTok/LinkedIn not connected.
+  - Metricool: auth ok; no ad account on either brand; no social profile on BROWREVOLUTION.
+  - n8n: manual runs 4057 (watchdog, ok) and 4056 (sync → diagnose: Meta yesterday S$34.39, 8 conversations; 4 on target, 1 over).

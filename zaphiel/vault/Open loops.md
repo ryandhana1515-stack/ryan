@@ -553,3 +553,11 @@ tags: [zaphiel, open-loops]
   - three n8n backup credentials;
   - FusionTech AI workspace;
   - father's email.
+
+## 2026-12-01 (APEX)
+- [ ] Ryan: approve release "APEX completion…" (812047eb) in Master Control → Security; then Zaphiel merges #116 and applies migration 063.
+- [ ] Ryan: approve "SCRIBE PowerPoint + Excel…" (e50e2789) → #115 (needs a new request if #116 merges first: the tree changes).
+- [ ] Ryan: type the paused-campaign instruction in APEX Assistant, then the plan code, then "Create on Facebook (paused)" and its code.
+- [ ] Brow WhatsApp → JOHN webhook (attribution only counts once Brow's messages reach the platform; Brow's CRM has only a self-test lead).
+- [ ] Metricool: connect Brow's Meta ad account and social profiles (optional; Meta API + Omneky already cover reporting).
+- [ ] TikTok / Google Ads / YouTube: not connected anywhere (Omneky or Metricool); connect only if Ryan wants those channels.
