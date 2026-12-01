@@ -561,3 +561,8 @@ tags: [zaphiel, open-loops]
 - [ ] Brow WhatsApp → JOHN webhook (attribution only counts once Brow's messages reach the platform; Brow's CRM has only a self-test lead).
 - [ ] Metricool: connect Brow's Meta ad account and social profiles (optional; Meta API + Omneky already cover reporting).
 - [ ] TikTok / Google Ads / YouTube: not connected anywhere (Omneky or Metricool); connect only if Ryan wants those channels.
+
+## 2026-12-01 16:10 UTC (APEX)
+- [ ] #120 approval (Ryan, Master Control → Security) → merge, re-queue 6 analyses, re-enable n8n Creative library node.
+- [ ] Meta video access: assign the Brow Facebook Page to the system user + new token with pages_read_engagement (Ryan).
+- [ ] Old SCRIBE request e50e2789 expires 2026-12-02 (deferred work; let it lapse).
