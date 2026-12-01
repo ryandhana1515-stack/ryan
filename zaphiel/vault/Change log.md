@@ -1354,3 +1354,13 @@ tags: [zaphiel, changelog]
 - First real creative scan (run 4071): **40 Brow ads read from Meta (38 distinct creatives: 33 video ads, 5 image ads)**. The first 2 images were analysed ("New Engagement Ad", "Image 3"); the rest continue at 2 per run.
 - The APEX cycle step hit Meta's rate limit (code 17) in runs 4066 and 4071. The audit, optimiser, cycle and APEX chat all re-read the same lists. Fix is #119 (shared reads + fail-safe); request e99a6916 is PENDING Ryan. Nothing was changed on Meta.
 - Brow stays in manual mode with live autopilot OFF.
+
+## 2026-12-01 16:10 UTC — #119 live; first fully green APEX run; #120 filed
+- #119 merged (079412d = approved tree), Vercel READY, release-check 200.
+- n8n run 4073: sync → diagnosis → optimiser → **APEX cycle** → creative library all green (first time). No Meta rate limit.
+- Found and fixed (PR #120, request 267039c3, PENDING Ryan):
+  - analyses used Meta's 64-px thumbnail; #120 switches to the full-size image or the 1080-px preview;
+  - post-based ads were skipped (the main ad);
+  - resume was recommended at 9.98 vs 10; #120 requires a clear margin.
+- Video files: Meta refuses with (#10) because the system-user token has no Facebook Page / pages_read_engagement. Founder action.
+- n8n: creative library batch 4 per run; the library node is disabled until #120 is live (re-enable after the deploy).
