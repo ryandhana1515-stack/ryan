@@ -1364,3 +1364,20 @@ tags: [zaphiel, changelog]
   - resume was recommended at 9.98 vs 10; #120 requires a clear margin.
 - Video files: Meta refuses with (#10) because the system-user token has no Facebook Page / pages_read_engagement. Founder action.
 - n8n: creative library batch 4 per run; the library node is disabled until #120 is live (re-enable after the deploy).
+
+## 2026-12-01 17:10 UTC — #120 released; #121 (one connected department) filed
+- #120 approved by Ryan. Released by fast-forwarding main to exactly the approved commit 06fbb47 (tree 3b86538): a later unapproved commit had landed on the same branch, so only the approved commit was released. Vercel dpl_2eg2uvKiD5aJDfMdRKGSyF5CLiRG READY, release-check 200. PR #120 closed with a note.
+- Re-queued the 6 analyses that had been made on 64-px thumbnails; the n8n library node is back on.
+- n8n run 4080 green:
+  - real images analysed at full size (1080×1350, 1440×1440);
+  - the main post-based ad is analysed from Meta's 1080-px preview, with Meta's exact refusal "(#10) … requires the 'p…" (Page permission);
+  - the cycle no longer recommends resume at 10.0 vs 10.
+- n8n: the practice-mode optimiser (a second decision engine) is removed from wzHChw7JrQy9Lrcw. The cycle is the only decision engine.
+- #121 (request 60d2d001, PENDING Ryan), changes:
+  - AI Diagnosis shows the cycle's decisions, with engine-bound buttons;
+  - every APEX tab shows the mode/LIVE/stop/last cycle with Run APEX now;
+  - ranking, Duplicate and approvals are wired to the engine;
+  - the Assistant gains propose_rules (Confirm card → owner's Rules form), run_cycle and review_decisions;
+  - cycle A/B tests are no longer always blocked; one target store;
+  - false or hard-coded labels are fixed.
+  - Evidence: a read-only audit found 5 other engines and 2 client-side verdict systems; 441/441 tests pass; browser-checked.
