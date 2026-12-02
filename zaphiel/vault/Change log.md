@@ -1396,3 +1396,8 @@ tags: [zaphiel, changelog]
   - n8n's "FusionTech APEX key" is Brow's business key, so the platform routes refuse it. Fixed by adding a founder-made TITAN key (`tk_…`, hashed, revocable).
   - The first ever CI run failed: a pg client newer than the Postgres 16 service broke the pg_restore test. Fixed by pinning the Postgres 16 client.
 - 445/445 tests pass locally.
+
+## 2026-12-02 — TITAN #122 CI green, release request filed
+- GitHub's default runner moved to Ubuntu 26.04 (no Postgres 16 client): ci.yml and titan.yml pinned to ubuntu-24.04. CI green on 9e1737a.
+- TITAN heartbeat (repo + n8n j819BlxVF3LTTEyr, still inactive) accepts result comments only from github-actions[bot].
+- Release request b80ff466 (pending, after #121) filed; old 8aa04358 cancelled.
