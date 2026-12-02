@@ -566,3 +566,9 @@ tags: [zaphiel, open-loops]
 - [ ] #120 approval (Ryan, Master Control → Security) → merge, re-queue 6 analyses, re-enable n8n Creative library node.
 - [ ] Meta video access: assign the Brow Facebook Page to the system user + new token with pages_read_engagement (Ryan).
 - [ ] Old SCRIBE request e50e2789 expires 2026-12-02 (deferred work; let it lapse).
+
+## 2026-12-02 14:10 UTC (TITAN)
+- [ ] Ryan approves #121 (request 60d2d001, expires 2026-12-03 17:03 UTC) in Master Control → Security, then Zaphiel merges it.
+- [ ] Ryan approves #122 TITAN (request b80ff466, commit 9e1737a, expires 2026-12-04 14:08 UTC) → Zaphiel merges after #121, applies migration 065, loads the register (61) + APEX backlog (8).
+- [ ] Ryan: GitHub repo secret ANTHROPIC_API_KEY (with a Console spend limit) or CLAUDE_CODE_OAUTH_TOKEN; branch protection on main.
+- [ ] Ryan: Master Control → TITAN → create key → paste into n8n Header Auth credential "TITAN key (X-EDG-Key)"; Zaphiel relinks heartbeat j819BlxVF3LTTEyr; Ryan presses Start TITAN.
