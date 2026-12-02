@@ -1381,3 +1381,18 @@ tags: [zaphiel, changelog]
   - cycle A/B tests are no longer always blocked; one target store;
   - false or hard-coded labels are fixed.
   - Evidence: a read-only audit found 5 other engines and 2 client-side verdict systems; 441/441 tests pass; browser-checked.
+
+## 2026-12-02 — PROJECT TITAN loop built (fusion-edg-core #122, stacked on #121)
+- Built:
+  - migration 065 `app.titan_*`;
+  - `titan.ts` (supervisor, heartbeat, results, digest);
+  - `/platform/titan/*`;
+  - Master Control → TITAN page;
+  - `.github/workflows/titan.yml` (worker → PR → CI → verifier) and `ci.yml`;
+  - Vercel release gate in `vercel.json`;
+  - register (61 requirements) and APEX backlog (8);
+  - n8n heartbeat j819BlxVF3LTTEyr (inactive until release).
+- Found:
+  - n8n's "FusionTech APEX key" is Brow's business key, so the platform routes refuse it. Fixed by adding a founder-made TITAN key (`tk_…`, hashed, revocable).
+  - The first ever CI run failed: a pg client newer than the Postgres 16 service broke the pg_restore test. Fixed by pinning the Postgres 16 client.
+- 445/445 tests pass locally.

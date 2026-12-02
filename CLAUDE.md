@@ -14,7 +14,7 @@ Zaphiel waking up. Nothing from any other project belongs in this brain (Ryan, 2
    `Decisions`, `Open loops`. Ryan edits these notes himself: treat his words there as
    instructions, newest date wins. Never re-ask what the vault answers; never contradict a
    recorded decision without flagging it.
-2. **Read the standing mandates and the queue:** APEX: `zaphiel/vault/00_CEO_Brain/23_APEX_Final_Mandate.md` (Ryan 2026-12-01, the current priority, supersedes earlier APEX prompts); AION: `zaphiel/vault/00_CEO_Brain/21_Project_AION_Mandate.md` (Ryan's
+2. **Read the standing mandates and the queue:** APEX: `zaphiel/vault/00_CEO_Brain/23_APEX_Final_Mandate.md` (Ryan 2026-12-01, the current priority, supersedes earlier APEX prompts); TITAN: `zaphiel/vault/00_CEO_Brain/25_TITAN_Mandate.md` (Ryan 2026-12-01: the engineering loop; work flows through it); AION: `zaphiel/vault/00_CEO_Brain/21_Project_AION_Mandate.md` (Ryan's
    Project AION objectives — never ask him to repeat them) and `22_Engineering_Queue.md` (what is done, in progress,
    blocked). Continue the highest open item (APEX first) unless Ryan asks for something else; update the queue with
    evidence before the session ends.
