@@ -8,6 +8,10 @@ The AI company operating system of FusionTech AI: one team of agents, one brain 
 master agent. Agents call each other directly and every customer-facing decision that involves
 money, contracts, publishing or refunds waits for Ryan.
 
+**Standing authorisation (Ryan, 2026-12-04, permanent):** routine engineering (build, repair, integrate, test,
+merge, deploy, monitor) runs without founder clicks under the release policy in [[26_Standing_Authorisation]];
+only account sign-ins, extra spend, ownership and critical security decisions go to Ryan.
+
 ## What FusionTech sells
 CEO Brain + AI workforce + CRM/ERP company data layer + automation + custom software + high-end
 websites, customised per customer (Ryan's directive, 2026-09-25: [[FusionTech AI — Product & Build Directive]];

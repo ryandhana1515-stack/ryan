@@ -948,4 +948,8 @@ AI Automation for a Smarter Tomorrow.
 Singapore to the World.
 
 
+## Founder directive — standing authorisation (Ryan, 2026-12-04, permanent)
+
+PERMANENT FOUNDER DIRECTIVE — AUTONOMOUS EXECUTION. The founder grants standing authorisation for routine engineering and technical operations across FusionTech AI. Only request founder intervention for external account authentication, additional spending beyond authorised limits, ownership changes or critical security decisions. Full verbatim text and the release policy: [[26_Standing_Authorisation]].
+
 Up: [[00 Home]]

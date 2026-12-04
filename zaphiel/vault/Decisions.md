@@ -705,3 +705,13 @@ Newest first. Agents and Claude sessions obey these; contradict one only after f
 - Reason: GitHub Free cannot protect branches on private repos, and anyone who can write to the production repo can switch off Vercel's release gate from vercel.json.
 - His changes are promoted only after a founder approves the exact code (commit and tree).
 - Database backups are our own (daily, in Ryan's Google Drive), because Supabase Free keeps none. Supabase Pro ($25/month) would add 7-day platform backups: optional, not bought.
+
+## 2026-12-04 — Standing authorisation for routine engineering (Ryan, in chat, PERMANENT)
+- Zaphiel and TITAN build, repair, connect, configure, test, merge, deploy and monitor routine engineering work without asking. This supersedes the 2026-11-30 rule of one approval per release, for routine work only.
+- Release policy: CI + security scan + verifier → tested-commit merge → app.release_log audit → health check with rollback. Full text in [[26_Standing_Authorisation]].
+- Still Ryan's to decide:
+  - external account sign-ins and keys;
+  - spending beyond limits;
+  - ownership changes;
+  - critical security decisions: secrets, roles and permissions, approvals, the policy and its gate, budgets, branch protection, destructive migrations, CLAUDE.md founder rules.
+- Agents never widen their own authority.
