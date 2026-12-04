@@ -1,9 +1,9 @@
 ---
 tags: [zaphiel, ceo-brain, management-view, live]
 updated_by: CEO Orchestrator ceo-orchestrator-1.0.1
-updated: 2026-12-04T19:07:01.983Z
+updated: 2026-12-04T20:07:01.949Z
 ---
-# Management view — Sat, 5 Dec, 03:07 am SGT
+# Management view — Sat, 5 Dec, 04:07 am SGT
 
 > Written by the [[10_Agents/00_CEO_Orchestrator|CEO Orchestrator]] every hour and after every event. The inbox to act on it: https://ryan1515.app.n8n.cloud/webhook/ceo-brain/inbox
 
@@ -21,55 +21,55 @@ updated: 2026-12-04T19:07:01.983Z
 ## Unresolved (68, 20 high)
 
 ### Approvals waiting (19)
-- **APPROVAL: build MEDICAL business website for Dashboard tester** · 1682 h · `task_web_lead_dash_v2medtest1`
-- **APPROVAL: Ryan — ask qualifying questions** · 1636 h · `task_mujy2u7k7vj21`
-- **ATLAS checkpoint 1: confirm understanding of Free & Easy Minimart** · 1636 h · `task_edg_lead_mujy2p8v3o4tx_1suvdli`
-- **REVIEW: website info needed — Research brief ready for Free & Easy Minimart (medium identity) — questions for John: Store address and opening hours (n** · 1636 h · `task_evt_3lrywe`
-- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1633 h · `task_muk537y1951na`
-- **APPROVAL: Ryan @ Free & Easy Minimart — ask qualifying questions** · 1619 h · `task_mukzgvq238yoy`
-- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1619 h · `task_mukzhqlw45yfy`
-- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1619 h · `task_mukziu5g8qfxy`
-- **ATLAS checkpoint 1: confirm understanding of Smile Plus Dental Surgery** · 1609 h · `task_edg_lead_wa6587587170_mukzk1yq`
-- **REVIEW: website info needed — Research brief ready for Smile Plus Dental Surgery (high identity) — questions for John: Which treatments should be feat** · 1609 h · `task_evt_kgtsqk`
-- **ATLAS checkpoint 1: confirm understanding of Edit Suits Co. Singapore** · 1594 h · `task_edg_lead_wa6587587170_mulklh7n`
-- **REVIEW: website info needed — Research brief ready for Edit Suits Co. Singapore (low identity) — questions for John: Which website or social page is E** · 1594 h · `task_evt_kpo8f5`
-- **ATLAS checkpoint 1: confirm understanding of OrangeTee** · 1588 h · `task_edg_lead_wa6587587170_mumu7duk`
-- **REVIEW: website info needed — Research brief ready for OrangeTee (high identity) — questions for John: Which rooms and features should the walkthrough** · 1587 h · `task_evt_lb9wyi`
-- **ATLAS checkpoint 1: confirm understanding of Tan Aircon Services Pte Ltd** · 1565 h · `task_edg_lead_wa6587587170_muo5thc0`
+- **APPROVAL: build MEDICAL business website for Dashboard tester** · 1683 h · `task_web_lead_dash_v2medtest1`
+- **APPROVAL: Ryan — ask qualifying questions** · 1637 h · `task_mujy2u7k7vj21`
+- **ATLAS checkpoint 1: confirm understanding of Free & Easy Minimart** · 1637 h · `task_edg_lead_mujy2p8v3o4tx_1suvdli`
+- **REVIEW: website info needed — Research brief ready for Free & Easy Minimart (medium identity) — questions for John: Store address and opening hours (n** · 1637 h · `task_evt_3lrywe`
+- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1634 h · `task_muk537y1951na`
+- **APPROVAL: Ryan @ Free & Easy Minimart — ask qualifying questions** · 1620 h · `task_mukzgvq238yoy`
+- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1620 h · `task_mukzhqlw45yfy`
+- **APPROVAL: Ryan @ Free & Easy Minimart — human review** · 1620 h · `task_mukziu5g8qfxy`
+- **ATLAS checkpoint 1: confirm understanding of Smile Plus Dental Surgery** · 1610 h · `task_edg_lead_wa6587587170_mukzk1yq`
+- **REVIEW: website info needed — Research brief ready for Smile Plus Dental Surgery (high identity) — questions for John: Which treatments should be feat** · 1610 h · `task_evt_kgtsqk`
+- **ATLAS checkpoint 1: confirm understanding of Edit Suits Co. Singapore** · 1595 h · `task_edg_lead_wa6587587170_mulklh7n`
+- **REVIEW: website info needed — Research brief ready for Edit Suits Co. Singapore (low identity) — questions for John: Which website or social page is E** · 1595 h · `task_evt_kpo8f5`
+- **ATLAS checkpoint 1: confirm understanding of OrangeTee** · 1589 h · `task_edg_lead_wa6587587170_mumu7duk`
+- **REVIEW: website info needed — Research brief ready for OrangeTee (high identity) — questions for John: Which rooms and features should the walkthrough** · 1588 h · `task_evt_lb9wyi`
+- **ATLAS checkpoint 1: confirm understanding of Tan Aircon Services Pte Ltd** · 1566 h · `task_edg_lead_wa6587587170_muo5thc0`
 - … +4 more
 
 ### Website builds failed (1)
-- **Build business website for Ryan @ OrangeTee** · 1586 h · `task_web_lead_wa6587587170_mumu7duk`
+- **Build business website for Ryan @ OrangeTee** · 1587 h · `task_web_lead_wa6587587170_mumu7duk`
 
 ### Leads needing a human (1)
-- Ryan @ Free & Easy Minimart needs a human · 1619 h · `lead_mujy2p8v3o4tx_1suvdli`
+- Ryan @ Free & Easy Minimart needs a human · 1620 h · `lead_mujy2p8v3o4tx_1suvdli`
 
 ### Overdue follow-ups (37)
-- Follow up: Ryan @ Free & Easy Minimart — send reply · 1635 h · `task_mujz6ojo5a82r`
-- Follow up: Ryan — send reply · 1593 h · `task_mumgfey34s0or`
-- Follow up: Ryan @ Edit Suits Co. Singapore — send reply · 1592 h · `task_mumhyd3n103qr`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujy8dd72eiep`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujy9wj66qkde`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyhlaf3isrc`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyjysj7jjer`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyq0h97jcd1`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyqx4a4h4vw`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyrw1q335vl`
-- Follow up: Ryan — ask qualifying questions · 1588 h · `task_mujyuei44djvz`
-- Follow up: Ryan @ Free & Easy Minimart — ask qualifying questions · 1588 h · `task_mujz16cvoj71`
-- Follow up: Ryan @ Free & Easy Minimart — send reply · 1588 h · `task_mujz67pg9jwhy`
-- Follow up: Ryan @ OrangeTee — send reply · 1586 h · `task_mumucjvo5z9vq`
-- Follow up: Ryan @ OrangeTee — send reply · 1586 h · `task_mumvnxwjfzkm`
+- Follow up: Ryan @ Free & Easy Minimart — send reply · 1636 h · `task_mujz6ojo5a82r`
+- Follow up: Ryan — send reply · 1594 h · `task_mumgfey34s0or`
+- Follow up: Ryan @ Edit Suits Co. Singapore — send reply · 1593 h · `task_mumhyd3n103qr`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujy8dd72eiep`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujy9wj66qkde`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyhlaf3isrc`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyjysj7jjer`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyq0h97jcd1`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyqx4a4h4vw`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyrw1q335vl`
+- Follow up: Ryan — ask qualifying questions · 1589 h · `task_mujyuei44djvz`
+- Follow up: Ryan @ Free & Easy Minimart — ask qualifying questions · 1589 h · `task_mujz16cvoj71`
+- Follow up: Ryan @ Free & Easy Minimart — send reply · 1589 h · `task_mujz67pg9jwhy`
+- Follow up: Ryan @ OrangeTee — send reply · 1587 h · `task_mumucjvo5z9vq`
+- Follow up: Ryan @ OrangeTee — send reply · 1587 h · `task_mumvnxwjfzkm`
 - … +22 more
 
 ### Stale leads (10)
-- Ryan @ Smile Plus Dental Surgery — no contact for 1609 h · 1609 h · `lead_wa6587587170_mukzk1yq`
-- Ryan — no contact for 1609 h · 1609 h · `lead_wa6587587170_mulk11b8`
-- Ryan @ Edit Suits Co. Singapore — no contact for 1593 h · 1593 h · `lead_wa6587587170_mulklh7n`
-- Ryan @ OrangeTee — no contact for 1587 h · 1587 h · `lead_wa6587587170_mumu7duk`
-- Ryan @ Tan Aircon Services Pte Ltd — no contact for 1565 h · 1565 h · `lead_wa6587587170_muo5thc0`
-- Ryan @ Ah Kow Plumbing — no contact for 1561 h · 1561 h · `lead_wa6587587170_muoefz7m`
-- Ryan @ Roen — no contact for 1546 h · 1546 h · `lead_wa6587587170_mupb9vri`
-- Ryan @ ROEN — no contact for 1544 h · 1544 h · `lead_wa6587587170_mupegy0q`
-- Ryan @ ROLEX — no contact for 1544 h · 1544 h · `lead_wa6587587170_mupethru`
-- Ryan — no contact for 1249 h · 1249 h · `lead_wa6587587170_mv6yxibx`
+- Ryan @ Smile Plus Dental Surgery — no contact for 1610 h · 1610 h · `lead_wa6587587170_mukzk1yq`
+- Ryan — no contact for 1610 h · 1610 h · `lead_wa6587587170_mulk11b8`
+- Ryan @ Edit Suits Co. Singapore — no contact for 1594 h · 1594 h · `lead_wa6587587170_mulklh7n`
+- Ryan @ OrangeTee — no contact for 1588 h · 1588 h · `lead_wa6587587170_mumu7duk`
+- Ryan @ Tan Aircon Services Pte Ltd — no contact for 1566 h · 1566 h · `lead_wa6587587170_muo5thc0`
+- Ryan @ Ah Kow Plumbing — no contact for 1562 h · 1562 h · `lead_wa6587587170_muoefz7m`
+- Ryan @ Roen — no contact for 1547 h · 1547 h · `lead_wa6587587170_mupb9vri`
+- Ryan @ ROEN — no contact for 1545 h · 1545 h · `lead_wa6587587170_mupegy0q`
+- Ryan @ ROLEX — no contact for 1545 h · 1545 h · `lead_wa6587587170_mupethru`
+- Ryan — no contact for 1250 h · 1250 h · `lead_wa6587587170_mv6yxibx`
