@@ -1428,3 +1428,23 @@ tags: [zaphiel, changelog]
 - Recorded in app.release_log (df5d965c, source zaphiel). Merged at the verified commit; the tree equals the verified tree.
 - Production gate: `class routine, via standing`. Built; post-deploy health success; release marked healthy.
 - No founder step.
+
+## 2026-12-06 — TITAN live: heartbeat on the TITAN key, Claude worker verified, automatic dispatch and merge (Zaphiel)
+- Ryan added CLAUDE_CODE_OAUTH_TOKEN and TITAN_KEY (GitHub) and the "TITAN key (X-EDG-Key)" n8n credential.
+- Heartbeat j819BlxVF3LTTEyr:
+  - rebound to the TITAN key and published (every 30 minutes, plus the 8:05 SGT digest);
+  - TITAN started on Ryan's instruction (caps: US$10/day, US$150/month, 2 tasks at a time).
+- The n8n GitHub credential refuses generic HTTP Request use (#126). Now:
+  - issues are created with n8n's GitHub node;
+  - the worker reports straight to TITAN;
+  - merges go through titan-merge.yml, which re-checks production's release gate on the exact code.
+- First live runs found two bugs, both fixed:
+  - the worker's packaging step failed (#129);
+  - the key-whitespace issue (#129).
+- First TITAN-written change released:
+  - #132, Overview ROAS tile;
+  - written by the Claude worker, independent verifier PASS, CI green;
+  - merged automatically by titan-merge (gate: routine, via standing);
+  - post-deploy healthy.
+- #133 (data service) failed verification (a weak fallback test) → TITAN retrying it (attempt 2, issue #134). A/B Studio is dispatched (#135).
+- A follow-up task was queued for the #132 caveats.

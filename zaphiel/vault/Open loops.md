@@ -581,3 +581,10 @@ tags: [zaphiel, open-loops]
 - [ ] Ryan: Meta Page assignment + reconnect (APEX-03 video files).
 - [ ] Zaphiel: work the APEX backlog directly under the standing policy until the TITAN worker is live.
 - [ ] Minor: market-research daily brief workflow mK8LuWxGITRr60GG errors on days with no brief file (404); not APEX.
+
+## 2026-12-06 (TITAN live)
+- [x] TITAN heartbeat on the TITAN key; Claude worker verified; dispatch and automatic merge proven (#132).
+- [ ] Ryan: GitHub → fusion-edg-core → Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests". Until then the worker cannot open its own PRs; Zaphiel opens them.
+- [ ] Ryan: Master Control → TITAN → "Replace the key", then paste the NEW key into BOTH the n8n credential "TITAN key (X-EDG-Key)" and the GitHub secret TITAN_KEY.
+  - GitHub holds the first key, which was replaced (revoked) five minutes later, so worker results get 401.
+- [ ] Ryan (hardening, optional): Vercel Ignored Build Step paste (see 2026-12-05).
