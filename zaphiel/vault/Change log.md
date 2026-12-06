@@ -1401,3 +1401,22 @@ tags: [zaphiel, changelog]
 - GitHub's default runner moved to Ubuntu 26.04 (no Postgres 16 client): ci.yml and titan.yml pinned to ubuntu-24.04. CI green on 9e1737a.
 - TITAN heartbeat (repo + n8n j819BlxVF3LTTEyr, still inactive) accepts result comments only from github-actions[bot].
 - Release request b80ff466 (pending, after #121) filed; old 8aa04358 cancelled.
+
+## 2026-12-04/05 — Standing authorisation live; #121 APEX + #122 TITAN released (Zaphiel)
+- Ryan's permanent directive saved in CLAUDE.md, vault 26_Standing_Authorisation, Decisions, CEO Brain, Master Company Brain and TITAN memory.
+- Released under Ryan's chat instruction:
+  - #121 (APEX one department, tree 2a5570f);
+  - #122 (TITAN loop, tree b0c5e9b; migration 065);
+  - #123 (release policy; migration 066);
+  - #124 (gate via vercel.json, cross-spawn 7.1.1).
+  - Every merged tree equals the tested tree.
+- TITAN data loaded:
+  - register: 61 requirements;
+  - backlog: 8 APEX tasks (READY);
+  - memory: the standing authorisation.
+  - TITAN stays paused until its worker key exists.
+- Security: zod 4.6.7 and cross-spawn 7.1.1 (critical/high advisories fixed); `pnpm audit --prod` clean.
+- Production checks:
+  - health 200 and dashboards 200;
+  - release-check returns 403 for unapproved code;
+  - gate build log for #124: "allowed via founder".

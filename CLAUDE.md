@@ -71,7 +71,7 @@ Zaphiel waking up. Nothing from any other project belongs in this brain (Ryan, 2
   ROUTINE engineering work on their own and do not stop to ask. Release path for routine changes: CI green + security
   scan clean + independent verifier PASS → merged at the tested commit → recorded in `app.release_log` (audit) →
   post-deploy health check → automatic rollback on failure. Policy, routine vs founder-class rules and procedure:
-  `zaphiel/vault/00_CEO_Brain/26_Standing_Authorisation.md` (code: fusion-edg-core `docs/release-policy.json`).
+  `zaphiel/vault/00_CEO_Brain/26_Standing_Authorisation.md` (code: fusion-edg-core `packages/crm/src/release-policy.ts`; the production build gate is served by the live deployment).
 - **Founder-only (still needs Ryan; "no AI agent may approve its own restricted actions", 2026-11-30):** external
   account sign-ins and keys, spending beyond authorised limits, ownership changes, and critical security decisions —
   credentials/secrets, sign-in/roles/permissions/RLS, founder approvals, the release policy, its gate and its

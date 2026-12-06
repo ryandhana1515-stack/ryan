@@ -572,3 +572,12 @@ tags: [zaphiel, open-loops]
 - [ ] Ryan approves #122 TITAN (request b80ff466, commit 9e1737a, expires 2026-12-04 14:08 UTC) → Zaphiel merges after #121, applies migration 065, loads the register (61) + APEX backlog (8).
 - [ ] Ryan: GitHub repo secret ANTHROPIC_API_KEY (with a Console spend limit) or CLAUDE_CODE_OAUTH_TOKEN; branch protection on main.
 - [ ] Ryan: Master Control → TITAN → create key → paste into n8n Header Auth credential "TITAN key (X-EDG-Key)"; Zaphiel relinks heartbeat j819BlxVF3LTTEyr; Ryan presses Start TITAN.
+
+## 2026-12-05 (standing authorisation)
+- [x] #121 and #122 released (Ryan's directive 2026-12-04).
+- [ ] Ryan (one paste, hardening): Vercel → fusion-edg-core-api → Settings → Build → Ignored Build Step. Paste the same line as vercel.json `ignoreCommand`; the Vercel connector got 403 on project settings.
+- [ ] Ryan: GitHub secret `ANTHROPIC_API_KEY` (with a Console spend limit) or `CLAUDE_CODE_OAUTH_TOKEN`, so the TITAN worker can code.
+- [ ] Ryan: Master Control → TITAN → Create key → n8n Header Auth credential "TITAN key (X-EDG-Key)"; also add the same key as GitHub secret `TITAN_KEY` (post-deploy health reports).
+- [ ] Ryan: Meta Page assignment + reconnect (APEX-03 video files).
+- [ ] Zaphiel: work the APEX backlog directly under the standing policy until the TITAN worker is live.
+- [ ] Minor: market-research daily brief workflow mK8LuWxGITRr60GG errors on days with no brief file (404); not APEX.
