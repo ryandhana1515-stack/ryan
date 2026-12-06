@@ -1420,3 +1420,11 @@ tags: [zaphiel, changelog]
   - health 200 and dashboards 200;
   - release-check returns 403 for unapproved code;
   - gate build log for #124: "allowed via founder".
+
+## 2026-12-06 — First routine release under the standing authorisation (Zaphiel)
+- fusion-edg-core #125, "APEX Workforce feed names every specialist" (TITAN task 52b8f372, APEX-24).
+- Independent verifier: FAIL on round 1 (Kling/Higgsfield/HeyGen names arrive through a variable) → fixed → PASS.
+- CI test and the release-policy check were both green.
+- Recorded in app.release_log (df5d965c, source zaphiel). Merged at the verified commit; the tree equals the verified tree.
+- Production gate: `class routine, via standing`. Built; post-deploy health success; release marked healthy.
+- No founder step.
