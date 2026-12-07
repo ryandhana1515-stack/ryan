@@ -1448,3 +1448,18 @@ tags: [zaphiel, changelog]
   - post-deploy healthy.
 - #133 (data service) failed verification (a weak fallback test) → TITAN retrying it (attempt 2, issue #134). A/B Studio is dispatched (#135).
 - A follow-up task was queued for the #132 caveats.
+
+## 2026-12-07 — TITAN: 7 of 10 APEX tasks done (Zaphiel relaying until Ryan's two GitHub settings)
+- Released through TITAN's automatic merge (titan-merge; gate: routine, via standing). Each has a verifier PASS and green CI, and each merged tree equals the tested tree:
+  - #132 ROAS tile;
+  - #136 GET marketing/data (Meta-first);
+  - #137 A/B Studio real Meta split test;
+  - #147 reach and age/gender from Meta;
+  - #148 diagnosis chips and Audience Targeting. Its first round failed (Duplicate opened the replace flow); Zaphiel fixed it.
+  - #149 "new version of this ad" is linked to its ad.
+- Still in TITAN's queue (3):
+  - APEX screens on marketing/data: #146 failed verification. CTR percent vs fraction would show 125%. The fix is in the brief.
+  - ROAS polish (follow-up).
+  - Create Content stale ad id (follow-up).
+- TITAN paused 2026-12-07 07:45 UTC. Overnight its runs kept failing at PR creation (Actions not allowed: 403), and their results got 401 (the GitHub TITAN_KEY is the revoked first key). Stale retries used up attempts; the infrastructure attempts were given back.
+- Production is healthy: /health, /app and /control all return 200.
