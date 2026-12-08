@@ -1463,3 +1463,16 @@ tags: [zaphiel, changelog]
   - Create Content stale ad id (follow-up).
 - TITAN paused 2026-12-07 07:45 UTC. Overnight its runs kept failing at PR creation (Actions not allowed: 403), and their results got 401 (the GitHub TITAN_KEY is the revoked first key). Stale retries used up attempts; the infrastructure attempts were given back.
 - Production is healthy: /health, /app and /control all return 200.
+
+## 2026-12-08 — TITAN fully autonomous (first unattended release: #160)
+- Ryan enabled "Actions may create PRs" and re-synced the TITAN key (GitHub + n8n): worker reports return HTTP 200.
+- Two worker bugs were fixed (founder-class, released on Ryan's instruction in chat):
+  - #154: a retry replaces its own stale titan/* branch;
+  - #157: the publish job may read the brief issue. That read was the real source of every "PR 403".
+- First release with no human in the loop: #160, "APEX cycle explains every no decision".
+  - The Claude worker wrote the code; the worker workflow (GitHub Actions) opened the PR.
+  - CI passed (463 tests) and the independent verifier passed it.
+  - TITAN recorded a routine release; the heartbeat started titan-merge, and production's gate allowed it (routine, via standing).
+  - Merged and reported DONE to TITAN (HTTP 200); Vercel built it; post-deploy healthy.
+  - The next task was dispatched automatically.
+- Vercel previews refuse commits by "titan" (not a team member). Production builds are unaffected.
