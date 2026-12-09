@@ -1476,3 +1476,15 @@ tags: [zaphiel, changelog]
   - Merged and reported DONE to TITAN (HTTP 200); Vercel built it; post-deploy healthy.
   - The next task was dispatched automatically.
 - Vercel previews refuse commits by "titan" (not a team member). Production builds are unaffected.
+
+## 2026-12-09 — TITAN: stale-merge snag found and handled; APEX evidence updated
+- #165 "Create Content forgets a stale replacement ad" was released with no human involved (the verifier failed attempt 1; attempt 2 passed).
+- The ROAS polish passed every check (#161), but #160 and #165 merged first. titan-merge correctly refused to merge code that was no longer what had been tested. But with no way back, it failed every 30 minutes.
+  - Zaphiel closed #161 and re-queued the task (attempt not counted).
+  - Zaphiel gave the screens task back the 2 attempts lost to the #154/#157 faults.
+  - The redo shipped as #168 (ROAS) and #169 (screens): both PASS, within 12 minutes.
+- The permanent fix is fusion-edg-core#170: on a stale merge, the PR is closed and the task re-queued automatically.
+  - It is founder-class because it touches .github/ and titan.ts. It is filed as a pending founder approval in Master Control (477a47db). Zaphiel did not approve it.
+- APEX-06 is VERIFIED in production. The 19:19 UTC cycle judged real Meta data against the S$10 target: "New Engagement Campaign" was at S$7.26 per WhatsApp conversation. The cycle names each paused object with its reason, and production /app shows "Looked at, no action".
+- APEX-09 evidence: 38 real creative analyses exist, but only 1 has real video timestamps. The rest are thumbnail-only until Meta Page access is granted (APEX-03).
+- APEX-21/23: the guards are live, but there has been no real decision to exercise them (the running ad is on target). Proof needs the paused test campaign (APEX-13).
