@@ -588,3 +588,10 @@ tags: [zaphiel, open-loops]
 - [ ] Ryan: Master Control → TITAN → "Replace the key", then paste the NEW key into BOTH the n8n credential "TITAN key (X-EDG-Key)" and the GitHub secret TITAN_KEY.
   - GitHub holds the first key, which was replaced (revoked) five minutes later, so worker results get 401.
 - [ ] Ryan (hardening, optional): Vercel Ignored Build Step paste (see 2026-12-05).
+
+## 2026-12-09 (Zaphiel)
+- [ ] FOUNDER: approve or reject fusion-edg-core#170 in Master Control → Security (477a47db): automatic re-queue when main moved on before a TITAN merge. Until then, Zaphiel re-queues stuck tasks by hand.
+- [ ] FOUNDER: Meta Page access for the system user (APEX-03). This also unlocks real video timestamps (APEX-09).
+- [ ] FOUNDER: one approval code for a PAUSED Meta test campaign (APEX-13). This unlocks APEX-14 to 18 and the production proof of the limits and duplicate guard (APEX-21/23).
+- [ ] FOUNDER: the LIVE autopilot switch when ready (APEX-30).
+
