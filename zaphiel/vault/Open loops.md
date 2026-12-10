@@ -595,3 +595,8 @@ tags: [zaphiel, open-loops]
 - [ ] FOUNDER: one approval code for a PAUSED Meta test campaign (APEX-13). This unlocks APEX-14 to 18 and the production proof of the limits and duplicate guard (APEX-21/23).
 - [ ] FOUNDER: the LIVE autopilot switch when ready (APEX-30).
 
+## 2026-12-10 (Zaphiel)
+- [ ] FOUNDER: set Brow's spending limits in Marketing → Rules: total daily cap and allowed actions (none saved). Suggested: total daily cap S$30 (today's spend ≈ S$28/day), per-campaign cap S$30, changes of at most 20% (already saved), allowed actions pause + budget. Then switch LIVE AUTOPILOT in person.
+- [ ] FOUNDER: one code in APEX Assistant for the paused test kit, once TITAN ships 84f58702.
+- [ ] TITAN a9f9e101 (original video via the Page) → then re-run n8n YQ7gVba2TerZNSZq and archive it.
+

@@ -1488,3 +1488,11 @@ tags: [zaphiel, changelog]
 - APEX-06 is VERIFIED in production. The 19:19 UTC cycle judged real Meta data against the S$10 target: "New Engagement Campaign" was at S$7.26 per WhatsApp conversation. The cycle names each paused object with its reason, and production /app shows "Looked at, no action".
 - APEX-09 evidence: 38 real creative analyses exist, but only 1 has real video timestamps. The rest are thumbnail-only until Meta Page access is granted (APEX-03).
 - APEX-21/23: the guards are live, but there has been no real decision to exercise them (the running ad is on target). Proof needs the paused test campaign (APEX-13).
+
+## 2026-12-10 — New Meta token: video files still refused; TITAN tasks queued
+- New Meta token saved at 17:41 UTC (Ryan). APEX re-analysed one video: Meta still refuses the original file ("(#10) Application does not have permission"). The re-analysis was stopped; earlier analyses are kept.
+- TITAN tasks queued:
+  - a9f9e101: read original videos through a Page access token, or the ad account's video library, kept in memory only.
+  - 84f58702: one-code paused test kit — create PAUSED, duplicate, pause, +10% budget, replace creative, read-back, spend 0.
+- New n8n workflow YQ7gVba2TerZNSZq, "APEX — Creative re-analysis backfill (one-off, manual)": it re-runs the 34 videos once the fix is live, then it is archived.
+- #169 (APEX screens on one data service) was released by TITAN with post-deploy healthy. The ROAS polish (#168) went stale again; Zaphiel re-queued it by hand. #170 is still pending with the founder.

@@ -715,3 +715,10 @@ Newest first. Agents and Claude sessions obey these; contradict one only after f
   - ownership changes;
   - critical security decisions: secrets, roles and permissions, approvals, the policy and its gate, budgets, branch protection, destructive migrations, CLAUDE.md founder rules.
 - Agents never widen their own authority.
+
+## 2026-12-10 — Ryan (in chat): paused test campaign and next APEX steps
+Ryan's words: "Create and verify a safely paused test campaign with zero intended advertising spend. Test duplication, pause, budget adjustment and creative replacement. … Verify the complete marketing automation system and prepare live Autopilot activation within my approved spending limits. No redesign, no new subscriptions and no unnecessary approval requests."
+- How Zaphiel applies it:
+  - Every Meta write still needs the owner's own 4-letter code from his signed-in app. This is the existing "no AI approves its own restricted actions" rule.
+  - TITAN is building a one-code paused test kit, so the whole test costs Ryan a single code.
+- No spending limits are saved yet: there is no total daily cap and no list of allowed actions. LIVE Autopilot cannot be switched on until Ryan sets them in Marketing → Rules. Zaphiel never sets budgets or limits.
