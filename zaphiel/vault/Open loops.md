@@ -600,3 +600,10 @@ tags: [zaphiel, open-loops]
 - [ ] FOUNDER: one code in APEX Assistant for the paused test kit, once TITAN ships 84f58702.
 - [ ] TITAN a9f9e101 (original video via the Page) → then re-run n8n YQ7gVba2TerZNSZq and archive it.
 
+## 2026-12-10 20:00 UTC (Zaphiel)
+- [x] #170 live (d44340f).
+- [x] Paused test kit live (cf8b8a2).
+- [ ] RYAN: type "run the paused test kit" in APEX Assistant and enter the code. It proves APEX-13 to 18.
+- [ ] TITAN a9f9e101 (original video via the Page), then the backfill (n8n YQ7gVba2TerZNSZq), then APEX-03/09.
+- [ ] RYAN: daily cap + allowed actions in Marketing → Rules, before LIVE AUTOPILOT.
+
