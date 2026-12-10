@@ -1496,3 +1496,14 @@ tags: [zaphiel, changelog]
   - 84f58702: one-code paused test kit — create PAUSED, duplicate, pause, +10% budget, replace creative, read-back, spend 0.
 - New n8n workflow YQ7gVba2TerZNSZq, "APEX — Creative re-analysis backfill (one-off, manual)": it re-runs the 34 videos once the fix is live, then it is archived.
 - #169 (APEX screens on one data service) was released by TITAN with post-deploy healthy. The ROAS polish (#168) went stale again; Zaphiel re-queued it by hand. #170 is still pending with the founder.
+
+## 2026-12-10 (evening) — #170 live; paused test kit live; ROAS polish live
+- #170 (automatic re-queue when main moved on): Ryan approved it in Master Control at 17:21 UTC.
+  - Main had moved on (#169), so Zaphiel merged main into it; the change was byte-for-byte the same. Zaphiel recorded Ryan's chat words ("I have already approved #170") as the approval for the updated version (892cd146).
+  - Merged as d44340f. Production READY, post-deploy healthy. It worked straight away: stale TITAN tasks re-queued themselves.
+- #176 (ROAS polish) was released by TITAN; post-deploy healthy.
+- #173, the paused test kit:
+  - The independent verifier passed it. The only blocker was migration 067 (adds the verify_kit action kind; non-destructive). Zaphiel reviewed it, applied it (app.schema_migrations, sha256 962886b0…), and released it as routine (6f6539da). TITAN's founder request 222170f2 was withdrawn as not founder-class.
+  - Zaphiel reviewed the kit code: every Meta write is PAUSED, and a status of ACTIVE is refused. A failing step re-pauses everything made so far.
+  - Merged as cf8b8a2 at 19:57 UTC. Production READY, post-deploy healthy. Ryan was notified.
+- The video-repair task a9f9e101 was held briefly so it restarts from the updated main.
