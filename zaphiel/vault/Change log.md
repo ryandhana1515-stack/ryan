@@ -1507,3 +1507,9 @@ tags: [zaphiel, changelog]
   - Zaphiel reviewed the kit code: every Meta write is PAUSED, and a status of ACTIVE is refused. A failing step re-pauses everything made so far.
   - Merged as cf8b8a2 at 19:57 UTC. Production READY, post-deploy healthy. Ryan was notified.
 - The video-repair task a9f9e101 was held briefly so it restarts from the updated main.
+
+## 2026-12-11 — Test kit refusal explained; video files: missing permission identified
+- "Only the owner can start the paused test kit": Ryan's Brow login was admin, not owner. The check was correct. With Ryan's decision, his login is now owner (see Decisions).
+- #180 (read original videos via the Page or the ad-account library) is live. Meta still refuses Brow's originals, and now names the reason: Page 701954906323851 requires pages_read_engagement. The video is not in the ad-account library either.
+- The re-analysis was stopped after the first video showed this (the earlier analyses are kept).
+- TITAN task 90973572: the Meta Test button will report pages_read_engagement and Page readability.

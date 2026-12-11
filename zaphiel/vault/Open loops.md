@@ -607,3 +607,8 @@ tags: [zaphiel, open-loops]
 - [ ] TITAN a9f9e101 (original video via the Page), then the backfill (n8n YQ7gVba2TerZNSZq), then APEX-03/09.
 - [ ] RYAN: daily cap + allowed actions in Marketing → Rules, before LIVE AUTOPILOT.
 
+## 2026-12-11 (Zaphiel)
+- [ ] RYAN (now owner): run the paused test kit in APEX Assistant (one code).
+- [ ] RYAN: in Meta Business Settings, add pages_read_engagement to the system user's token, with Brow's Page (701954906323851) assigned. Then Zaphiel re-runs the video analysis (n8n YQ7gVba2TerZNSZq).
+- [ ] RYAN: daily cap + allowed actions in Marketing → Rules, before LIVE AUTOPILOT.
+
