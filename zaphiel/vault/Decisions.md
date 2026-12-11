@@ -722,3 +722,10 @@ Ryan's words: "Create and verify a safely paused test campaign with zero intende
   - Every Meta write still needs the owner's own 4-letter code from his signed-in app. This is the existing "no AI approves its own restricted actions" rule.
   - TITAN is building a one-code paused test kit, so the whole test costs Ryan a single code.
 - No spending limits are saved yet: there is no total daily cap and no list of allowed actions. LIVE Autopilot cannot be switched on until Ryan sets them in Marketing → Rules. Zaphiel never sets budgets or limits.
+
+## 2026-12-11 — Ryan is Brow Revolution's owner in the platform
+- Ryan's choice in chat: "I own Brow: make me owner". It is consistent with the vault (2026-10-12: Brow Revolution is Ryan's own business).
+- Ryan's login in the Brow tenant (user 6398689d) changed from admin "Ryan (FusionTech reviewer)" to owner "Ryan Dhana (Owner)".
+- The unlinked placeholder "Owner (to confirm)" (497c3cf3) was retired: made inactive and kept for the audit trail.
+- Nobody else gained access. Audit: Brow's audit_logs entry user.role_change, correlation zaphiel-2026-12-11-brow-owner.
+- The test kit's owner-only check was correct and is unchanged.
