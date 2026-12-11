@@ -1513,3 +1513,20 @@ tags: [zaphiel, changelog]
 - #180 (read original videos via the Page or the ad-account library) is live. Meta still refuses Brow's originals, and now names the reason: Page 701954906323851 requires pages_read_engagement. The video is not in the ad-account library either.
 - The re-analysis was stopped after the first video showed this (the earlier analyses are kept).
 - TITAN task 90973572: the Meta Test button will report pages_read_engagement and Page readability.
+
+## 2026-12-11 (night) — Full APEX audit (11 tabs) → 32 TITAN repairs queued
+- Paused test kit run (code 4PW3) failed at step 1 because Meta refused it: "You need access to create ads for this Page" (100/1487202). An empty PAUSED campaign shell (120251243682740073) was left; it cannot spend.
+  - TITAN b75d5732: check Page access before creating anything, fall back to a Page the token may advertise for, clean up on failure.
+- Three independent auditors (code + production SELECT + local Playwright, 235 clicks; no JS errors, no 404/500) found 36 problems. 32 TITAN tasks were queued; overlaps were merged, and the Brand Kit, HeyGen and Meta items went to Ryan.
+- Headline findings:
+  - Screens disagree because they read different sources. Overview CPL ≈ S$7 vs Analytics ≈ S$664 for the same period; three screens say "no target" although S$10 is saved.
+  - Diagnosis never feeds the decision engine.
+  - The Decisions panel is empty after the first cycle of each day.
+  - Owner caps can be bypassed on resume and on lifetime-budget launches.
+  - max_budget_change_pct is not enforced on manual budget changes.
+  - The A/B Studio does not test A against B.
+  - Kling/Higgsfield/HeyGen jobs never finish without Omneky.
+  - The Brand Kit is used only in Create Content.
+  - Brand Kit URL import: SSRF.
+  - The status strip stays stale after Emergency stop.
+- Order: safety and consistency first (caps, SSRF, status strip, one target, Decisions panel, engine rules, Diagnosis→engine). app.html tasks are chained so they don't collide.

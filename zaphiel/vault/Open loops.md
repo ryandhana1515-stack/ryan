@@ -612,3 +612,9 @@ tags: [zaphiel, open-loops]
 - [ ] RYAN: in Meta Business Settings, add pages_read_engagement to the system user's token, with Brow's Page (701954906323851) assigned. Then Zaphiel re-runs the video analysis (n8n YQ7gVba2TerZNSZq).
 - [ ] RYAN: daily cap + allowed actions in Marketing → Rules, before LIVE AUTOPILOT.
 
+## 2026-12-11 night (Zaphiel) — founder items from the audit
+- [ ] RYAN in Meta Business Settings (one visit): system user → assign Brow's Page with Create ads (full control) + pages_read_engagement on the token. Unblocks the test kit and the original videos.
+- [ ] RYAN: Brow's HeyGen key failed its test on 2026-11-17 (the card wrongly shows "Not tested"). Re-enter a valid key, or leave HeyGen unused.
+- [ ] RYAN: Brow has no Brand Kit. Brand Kit → Import from URL (Brow's website) → Approve → upload the logo. Every ad so far was written without one.
+- [ ] TITAN: 32 audit repairs + kit repair + Meta test (#183). Zaphiel babysits releases (stale merges, migrations).
+
