@@ -1548,3 +1548,15 @@ tags: [zaphiel, changelog]
 - Founder PRs refreshed onto current main, with full suite 527/527 and an identical diff:
   - #224 (Omneky aspect + private file storage) is now at 3f0b96e.
   - #249 (optional Meta ad-account field) is now at 61c791c.
+
+## 2026-12-14 (evening) — TITAN shipped 6 APEX repairs; all live
+- Released, merged and live: #272 (Decisions panel), #273 (automatic video re-analysis), #278 (Meta retries), #279 (Analytics on the central data service), #281 (Overview chart/export/ROAS on the tiles' read), #283 (AI Diagnosis findings drive the engine).
+  - Production deployment 45923e5 is READY and its post-deploy check passed.
+  - Builds marked CANCELED were superseded by the next merge, which includes them.
+- Production proof:
+  - The 16:17 cycle stores its decisions and the "skipped" reasons on the cycle event (#272).
+  - At 16:20, #273's daily probe ran and Meta still refuses the original videos: the Page asset is not yet assigned. APEX probes once a day and stays on the thumbnail analyses until then.
+- The verifier caught two bad attempts before they shipped:
+  - 515caeef attempt 1: a shared retry budget across businesses. Fixed in attempt 2.
+  - 3b550bf1 attempt 1: a page-breaking syntax error. TITAN retries it automatically.
+- Brow's 4 ads and campaigns are all PAUSED: spend yesterday was 0. The engine holds 1 decision, which needs the owner's code.
