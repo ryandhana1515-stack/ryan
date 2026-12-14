@@ -1530,3 +1530,21 @@ tags: [zaphiel, changelog]
   - Brand Kit URL import: SSRF.
   - The status strip stays stale after Emergency stop.
 - Order: safety and consistency first (caps, SSRF, status strip, one target, Decisions panel, engine rules, Diagnosis→engine). app.html tasks are chained so they don't collide.
+
+## 2026-12-14 — APEX final activation: TITAN queue unblocked, gaps queued, Meta discrepancy explained
+- Ryan's mandate (2026-12-14): make the whole APEX department operational through TITAN. The AI Diagnosis page layout is accepted as is, so no more redesign.
+- TITAN had been idle since 13 Dec 02:00 UTC with 10 tasks READY. Every chain waited on two tasks that Zaphiel had parked in BACKLOG while #241 was built.
+  - 5116f4cc was rewritten as "AI Diagnosis findings drive the engine". It keeps the approved layout and adds the #241 reviewer follow-ups.
+  - a28f73f4 (Decisions panel) was released again. It was dispatched at 14:27 and released at 14:35 UTC as #272, with verifier PASS and the routine release recorded.
+- New TITAN tasks for gaps found in production:
+  - a240122b: automatic full-video re-analysis once Meta gives the original files. Today 33 of 34 Brow videos are analysed from thumbnails only; the one-off n8n backfill will no longer be needed.
+  - 515caeef: retry Meta's temporary errors inside the run. On 14 Dec at 04:17, one "code 2" error skipped a whole 3-hour cycle.
+- The Meta discrepancy is explained. The token holds all 5 permissions: Meta's own test on 10 Dec granted pages_show_list, ads_management, ads_read, pages_read_engagement and pages_manage_ads. Meta still refuses ad sets on Page 701954906323851 (1487202) and refuses the video files, because the Page asset is not assigned to the system user with the "Create ads" task. Assigning the asset is separate from granting the token's permissions, and only Ryan can do it, in Meta Business Settings.
+- n8n health:
+  - The 3-hourly sync → diagnosis → engine → creative library workflow runs.
+  - The watchdog alarmed on 11–12 Dec because of the failed kit, then cleared itself after 24 hours.
+  - The only failing workflow is the non-APEX market-research brief (404 on days with no file).
+- Omneky generation has never been run in production for Brow: all 4 creative requests are still awaiting a code. This needs Ryan to approve one image (prepaid Omneky credits; balance 2952).
+- Founder PRs refreshed onto current main, with full suite 527/527 and an identical diff:
+  - #224 (Omneky aspect + private file storage) is now at 3f0b96e.
+  - #249 (optional Meta ad-account field) is now at 61c791c.
