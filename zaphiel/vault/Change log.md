@@ -1560,3 +1560,21 @@ tags: [zaphiel, changelog]
   - 515caeef attempt 1: a shared retry budget across businesses. Fixed in attempt 2.
   - 3b550bf1 attempt 1: a page-breaking syntax error. TITAN retries it automatically.
 - Brow's 4 ads and campaigns are all PAUSED: spend yesterday was 0. The engine holds 1 decision, which needs the owner's code.
+
+## 2026-12-15 — APEX repair chain complete: all audit tasks DONE and live
+- TITAN finished the whole chain overnight. Each task had an independent verifier PASS, a routine release and was merged; every production deploy passed its post-deploy check (last: c02d1d5).
+  - #291: Overview quick actions are real (Budget and Pause go through the ad-action sheet; the dead Calendar tile is gone).
+  - #294: the Omneky monitor now reports Meta's count. Production 01:08: "115 conversations counted by Meta (7.57 per conversation)" instead of "0 leads".
+  - #295: the A/B test really compares version A with version B.
+  - #297: Manage Ads keeps A/B and Ask APEX when a campaign is ticked, and gains a replace-creative control.
+  - #299: the approved launch plan equals what is created.
+  - #301: Create Content (expired briefs, video publish, diagnosis briefs carried over).
+  - #303: approval-code steps and the weekly credit limit on manual generation.
+- Production proof, every 3 h since: diagnosis "(Meta): 3 findings"; the audit, monitor and engine all read Meta; the cycle stores its decisions.
+- TITAN has nothing READY. Only founder-class #224 and #249 wait, for Ryan's approval.
+- Still blocked on Ryan:
+  - Meta Page asset assignment: the daily probe still refuses the original videos.
+  - #224/#249 approval.
+  - One Omneky image with its code.
+  - The paused test kit.
+  - LIVE autopilot stays OFF.
