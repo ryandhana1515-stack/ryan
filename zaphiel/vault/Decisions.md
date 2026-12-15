@@ -729,3 +729,13 @@ Ryan's words: "Create and verify a safely paused test campaign with zero intende
 - The unlinked placeholder "Owner (to confirm)" (497c3cf3) was retired: made inactive and kept for the audit trail.
 - Nobody else gained access. Audit: Brow's audit_logs entry user.role_change, correlation zaphiel-2026-12-11-brow-owner.
 - The test kit's owner-only check was correct and is unchanged.
+
+## 2026-12-15 — Ryan approved #224 and #249 (chat: "Approve 224 and 249")
+- #224: Omneky aspect ratio plus generated files kept in the business's private storage.
+  - Approval 9241f0c8, recorded for commit b4b1345 (tree dd71990).
+  - Merged as e8ec41a; the merged tree equals the approved tree.
+- #249: optional Ad account ID on the Meta secure form.
+  - Approval 6a875516, then 415a6960 after the refresh onto #224, for commit aeea2bf (tree 72d9ac2).
+  - Merged as 69052db.
+- Both changes were identical to the reviewed diffs, with tests 571/572 green and CI green. Production READY, post-deploy success.
+- The old requests (5ba72dba, dddfd2a5) are cancelled, superseded by the approvals above.
