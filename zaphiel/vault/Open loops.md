@@ -626,3 +626,4 @@ tags: [zaphiel, open-loops]
 - [ ] RYAN, after the Meta step: in APEX Assistant, "run the paused test kit", then the code.
 - [ ] Zaphiel/TITAN: chain 5116f4cc → 3b550bf1 → 7d85a9b5 → 7af1b6f8 → 0f2b95a6 → cfeefd92 → 0d04c957 → 46d4ce47 → ba418eea; then c574d382 → 6ed3f8b0; a240122b; 515caeef. Verify each in production.
 - [ ] LIVE autopilot stays OFF until the kit passes and Ryan sets a daily cap and the allowed actions in Rules.
+- [x] 2026-12-15: #224 and #249 approved by Ryan, merged and live. TITAN now has no open task.
